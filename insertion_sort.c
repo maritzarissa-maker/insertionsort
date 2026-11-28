@@ -5,6 +5,13 @@ int main() {
   int n = sizeof(data) / sizeof(data[0]);
   int i, j, key;
 
+  printf("Ukuran Dataset: %d\n", n);
+  printf("Sebelum diurutkan: ");
+
+  for (i = 0; i < n; i++) {
+    printf("%d ", data[i]);
+  }
+
   //proses insertion sort
   for (i = 1; i < n; i++) {
     key = data[i];
@@ -18,7 +25,7 @@ int main() {
     data[j + 1] = key;
   }
 
-  printf("hasil pengurutan : ");
+  printf("\nSesudah diurutkan: ");
 
   for (i = 0; i < n; i++) {
     printf("%d ", data[i]);
